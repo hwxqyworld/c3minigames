@@ -4,6 +4,8 @@
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
 #define BOARD_SIZE 16
 #define SNAKE_MAX_LEN (BOARD_SIZE * BOARD_SIZE)
 typedef enum { UP, DOWN, LEFT, RIGHT } Direction;
